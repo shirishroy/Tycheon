@@ -1,0 +1,92 @@
+#root {
+  max-width: 1280px;
+  margin: 0;
+  padding: 0;
+  text-align: center;
+}
+html,
+body {
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+  width: 100%;
+  background-color: #F6F3EC;
+
+}
+@font-face {
+  font-family: 'Satoshi';
+  src: url('./fonts/Satoshi/Satoshi-Regular.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Satoshi';
+  src: url('./fonts/Satoshi/Satoshi-Bold.woff2') format('woff2');
+  font-weight: 700;
+  font-style: normal;
+}
+
+/* index.css */
+.custom-toast {
+  background-color: #E0D8C4 !important; /* beige tone */
+  border-radius: 6px;
+  box-shadow: 0 2px 6px rgba(215, 155, 155, 0.1);
+}
+
+.custom-toast-body {
+  font-family: 'Satoshi', sans-serif;
+  font-size: 15px;
+  color: #473423; /* dark brown text */
+}
+/* Override the default green progress bar */
+.Toastify__progress-bar {
+  background: #a5998b !important; /* dark beige */
+}
+
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  padding: 0em;
+ 
+
+}
+
+.read-the-docs {
+  color: #888;
+}
+/* Hide scrollbar utility */
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+
+.scrollbar-hide {
+  -ms-overflow-style: none;  /* IE and Edge */
+  scrollbar-width: none;     /* Firefox */
+}

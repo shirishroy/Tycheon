@@ -1,0 +1,102 @@
+[
+  {
+    "id": "p001",
+    "name": "Black Vanilla",
+    "images": {
+      "10ml": "../assets/ProductPage/blackvanilla.png",
+      "30ml": "../assets/ProductPage/blackvanilla.png"
+    },
+    "prices": {
+      "10ml": 149,
+      "30ml": 399
+    },
+    "fragranceTagline": "Floral, Musky.",
+    "description": "Step into a world where elegance meets allure. Black Vanilla opens with a juicy burst of blackcurrant and white peach, softened by creamy coconut and a sparkle of Calabrian bergamot — instantly captivating and impossible to ignore.\nAt its heart, a luxurious bouquet of violet, Egyptian jasmine, and Bulgarian rose blooms with sensual depth, wrapping you in floral sophistication. Finally, a warm, addictive base of Madagascar vanilla and soft white musk lingers on the skin — comforting, velvety, unforgettable.\nBlack Vanilla is not just a scent. It’s a statement. Bold, smooth, and magnetic — made for those who don’t follow trends, they create them.",
+    "reasonsToLove": [
+      "Long-lasting and attention-grabbing",
+      "Rich, creamy vanilla with a fruity twist",
+      "Perfect for daydreamers, romantics, and rule-breakers",
+      "Once you wear Black Vanilla, you won’t want anything else.\nLuxury in every spray — without the luxury price."
+    ],
+    "olfactoryNotes": {
+      "top": ["Blackcurrant", "White Peach", "Coconut", "Calabrian Bergamot"],
+      "middle": ["Violet", "Egyptian Jasmine", "Bulgarian Rose"],
+      "base": ["Madagascar Vanilla", "White Musk"]
+    }
+  },
+  {
+    "id": "p002",
+    "name": "Royalty",
+    "images": {
+      "10ml": "../assets/ProductPage/Passion10ml.png",
+      "30ml": "../assets/ProductPage/Passion30ml.png"
+    },
+    "prices": {
+      "10ml": 149,
+      "30ml": 399
+    },
+    "fragranceTagline": "Oud, Warm Spicy, Smoky.",
+    "description": "Command the room without saying a word. Royalty is a scent born from power, elegance, and mystery — crafted for those who don’t just arrive, they make an entrance.\nIt begins with a bold touch of saffron, instantly rich and magnetic. At the heart, velvety rose and smoky frankincense rise like incense in a royal hall — warm, mysterious, and unforgettable.\nThen comes the throne-worthy finale: deep oud, amberwood, and leather blend with sweet benzoin, rugged birch, and a subtle kiss of raspberry — a daring contrast of strength and seduction.\nRoyalty isn’t just a fragrance — it’s a feeling.\nPower. Passion. Prestige. All in one bottle.",
+    "reasonsToLove": [
+      "Strong, long-lasting scent that turns heads",
+      "Rich, smoky-oud elegance with a modern twist",
+      "Perfect for nights out, special moments, or whenever you want to feel unstoppable",
+      "Smell like royalty. Rule your world.\nLuxury redefined — without the royal price tag."
+    ],
+    "olfactoryNotes": {
+      "top": ["Saffron"],
+      "middle": ["Rose", "Olibanum (Frankincense)"],
+      "base": ["Oud", "Amberwood", "Leather", "Benzoin", "Birch", "Raspberry"]
+    }
+  },
+  {
+    "id": "p003",
+    "name": "Blu Aurum",
+    "images": {
+      "10ml": "../assets/ProductPage/BluArum10ml.png",
+      "30ml": "../assets/ProductPage/BluArum30ml.png"
+    },
+    "prices": {
+      "10ml": 149,
+      "30ml": 349
+    },
+    "fragranceTagline": "Citrus, Fresh Spicy.",
+    "description": "Blu Aurum is a fragrance made for those who live with purpose and move with style. It opens with a crisp, energizing burst of grapefruit, lemon, mint, and a hint of pink pepper — instantly fresh, instantly captivating. A splash of bergamot adds a citrusy sparkle that feels like confidence in a bottle.\nAs it settles, the heart reveals a warm and spicy blend of ginger, nutmeg, and jasmine, elevated by Iso E Super — creating a smooth, modern edge that draws people in without trying too hard.\nThe base is where the magic lingers: deep incense, smoky vetiver, and rich woods like cedar and sandalwood, wrapped in earthy patchouli, labdanum, and soft white musk. It’s a luxurious finish that stays with you — refined, masculine, and effortlessly magnetic.",
+    "reasonsToLove": [
+      "Fresh, spicy, and woody — a perfect all-rounder",
+      "Clean and modern with a luxurious twist",
+      "Long-lasting and attention-grabbing without being overpowering",
+      "Smell like success. Feel unstoppable.\nBlu Aurum — where freshness meets gold."
+    ],
+    "olfactoryNotes": {
+      "top": ["Grapefruit", "Lemon", "Mint", "Pink Pepper", "Bergamot"],
+      "middle": ["Ginger", "Nutmeg", "Jasmine"],
+      "base": ["Incense", "Vetiver", "Cedar", "Sandalwood", "Patchouli", "Labdanum", "White Musk"]
+    }
+  },
+  {
+    "id": "p004",
+    "name": "Passion",
+    "images": {
+      "10ml": "../assets/ProductPage/Black10ml.png",
+      "30ml": "../assets/ProductPage/blackvanilla.png"
+    },
+    "prices": {
+      "10ml": 149,
+      "30ml": 349
+    },
+    "fragranceTagline": "Fruity, Floral.",
+    "description": "Bright, juicy, and irresistibly playful — Passion is the fragrance that turns heads and lifts hearts. It opens with a sparkling burst of passionfruit, grapefruit, pineapple, tangerine, and a hint of sweet strawberry — like sunshine in a bottle.\nAs it warms on your skin, delicate peony, vanilla orchid, and jasmine bloom, blending beautifully with red berries and soft lily-of-the-valley. It’s feminine, flirty, and full of life.\nThe base is smooth and sensual, with a cozy trail of musk, woody notes, and earthy oakmoss — leaving behind a soft yet confident signature wherever you go.",
+    "reasonsToLove": [
+      "Juicy, fruity-floral perfection",
+      "Light, long-lasting, and mood-lifting",
+      "Ideal for day, night, or whenever you want to feel amazing",
+      "One spray and you’re the main character.\nPassion — wear your heart out loud."
+    ],
+    "olfactoryNotes": {
+      "top": ["Passionfruit", "Grapefruit", "Pineapple", "Tangerine", "Big Strawberry"],
+      "middle": ["Peony", "Vanilla Orchid", "Jasmine", "Lily-of-the-Valley", "Red Berries"],
+      "base": ["Musk", "Woody Notes", "Oakmoss"]
+    }
+  }
+]

@@ -1,0 +1,14 @@
+# client
+client/node_modules
+client/dist
+client/.env
+
+# working-Backend
+working-backend/node_modules
+working-backend/.env
+working-backend/credentials.json
+
+# General
+*.log
+.env
+.DS_Store
